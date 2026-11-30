@@ -109,6 +109,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [Nyria](https://nyria.io/automate/tradingview-to-hyperliquid) - Turns TradingView, Discord and Telegram alerts into Hyperliquid perp orders, with free paper trading.
 - [PerpGuard](https://perpguard.com) - Trade-only agent that trims leveraged Hyperliquid positions before liquidation.
 - [Senpi](https://senpi.ai) - Agent that runs Hyperliquid strategies from templates or plain-language prompts.
+- [Signalview](https://www.signalview.xyz) - Hosted AI agents that trade scored Hyperliquid perp signals through trade-only agent keys.
 - [WunderTrading](https://wundertrading.com/en/hyperliquid-trading-bot) - Multi-exchange platform with Hyperliquid grid, DCA and signal bots.
 
 ## Analytics and explorers
